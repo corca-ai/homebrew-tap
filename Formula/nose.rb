@@ -1,25 +1,25 @@
 class Nose < Formula
   desc "Detect semantic (Type-4) code clones and refactoring candidates across many languages"
   homepage "https://github.com/corca-ai/nose"
-  version "0.21.1"
+  version "0.22.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/corca-ai/nose/releases/download/v0.21.1/nose-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "1886c85df6514bf73acc8bbb2e5fff28afb235c04ee9836040edefab03b36128"
+      url "https://github.com/corca-ai/nose/releases/download/v0.22.0/nose-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "e9f57903f04929130acd0e655bda83b97ed644511dae5e36b367d48b94cac595"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/corca-ai/nose/releases/download/v0.21.1/nose-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "d2834adb58714d5a4729c8957b1127baab7b6e7040f910eb81a9440ff4221cdc"
+      url "https://github.com/corca-ai/nose/releases/download/v0.22.0/nose-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "6ce7326aeab565199c06ba6c30b8c84de1e7d664d89cfe35894ef029ceb3b03a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/corca-ai/nose/releases/download/v0.21.1/nose-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ede00e3b6d7d9ae8ba4f705b8a02486079d02882cd67ae76d947971cd09646db"
+      url "https://github.com/corca-ai/nose/releases/download/v0.22.0/nose-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0eb5313a363490a9d8f584eef7d433a5271502af10eda12d3205dff7b31b7f44"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/corca-ai/nose/releases/download/v0.21.1/nose-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1636eb28f11bace6c80956a1e8ad1e7da1b93f351cd9f509a371daf098142459"
+      url "https://github.com/corca-ai/nose/releases/download/v0.22.0/nose-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3fa9524c2ff7bc7b71b5a8ce1cd5a20c89d3ee62f9b1060bdcdda1f6313cc8ca"
     end
   end
   license "MIT"
