@@ -1,25 +1,25 @@
 class Awiki < Formula
   desc "CLI for exploring and maintaining flat-file Markdown wikis"
   homepage "https://github.com/corca-ai/awiki"
-  version "0.6.0"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/corca-ai/awiki/releases/download/v0.6.0/awiki-aarch64-apple-darwin.tar.xz"
-      sha256 "78f299201922c191f56068edea80dedddb340d5d93a6d367e84d6d8192d35baf"
+      url "https://github.com/corca-ai/awiki/releases/download/v0.7.0/awiki-aarch64-apple-darwin.tar.xz"
+      sha256 "7595644db3a4644081a82017038541c5ce5495272c715727ad83b8b13861913c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/corca-ai/awiki/releases/download/v0.6.0/awiki-x86_64-apple-darwin.tar.xz"
-      sha256 "84f7bc216c84dc84595534829d7dd37ed5f4a17f90b086eabb9581f068747222"
+      url "https://github.com/corca-ai/awiki/releases/download/v0.7.0/awiki-x86_64-apple-darwin.tar.xz"
+      sha256 "3cc1179920c7f77e5fab657270085db1c3d67d38c1a3124db6d43de52fc23754"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/corca-ai/awiki/releases/download/v0.6.0/awiki-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "c29effc9567ffa2da1829136710276c314371fc25ec907e38ef0247866fb93d8"
+      url "https://github.com/corca-ai/awiki/releases/download/v0.7.0/awiki-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "24be52539545f0b283fa2e7dfac15523a396713339f3130034675294c2b18373"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/corca-ai/awiki/releases/download/v0.6.0/awiki-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c6e911ede51e895e75e9e1cc93d9e69b07188008edf883409dd210a36aa99f27"
+      url "https://github.com/corca-ai/awiki/releases/download/v0.7.0/awiki-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e1605d3acece8920e784f6340402b673687784feb23ef25924216eb784c2bec8"
     end
   end
   license "MIT"
