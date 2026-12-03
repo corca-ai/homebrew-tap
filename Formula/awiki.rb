@@ -1,33 +1,35 @@
 class Awiki < Formula
   desc "CLI for exploring and maintaining flat-file Markdown wikis"
   homepage "https://github.com/corca-ai/awiki/blob/main/README.md"
-  version "0.7.1"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/corca-ai/awiki/releases/download/awiki-v0.7.1/awiki-aarch64-apple-darwin.tar.xz"
-      sha256 "9f2f6a6108d20e2a4a1a99bb811b21f3b6066063b842c70ad84d24fee6361187"
+      url "https://github.com/corca-ai/awiki/releases/download/v0.8.0/awiki-aarch64-apple-darwin.tar.xz"
+      sha256 "287b292d12db0cbd11b50f25f7e38459cfb401fe0dd1708f1b29c67b1ded6cb5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/corca-ai/awiki/releases/download/awiki-v0.7.1/awiki-x86_64-apple-darwin.tar.xz"
-      sha256 "0356fda534d0032735e4a0f75082960439778b3afc72243b03c432e6de04768f"
+      url "https://github.com/corca-ai/awiki/releases/download/v0.8.0/awiki-x86_64-apple-darwin.tar.xz"
+      sha256 "cb356d88955b131f11a8912a9ce105b569f2660acb17c7e34ab8c9ac0ba0391c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/corca-ai/awiki/releases/download/awiki-v0.7.1/awiki-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ac1ec5b152e13b802f6cb0bf269d32c5932515a3e42e352914b5845feb698bca"
+      url "https://github.com/corca-ai/awiki/releases/download/v0.8.0/awiki-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d47d6513f6f67312452d89e4d9d11d334d1453e0b24202141ff7790fa4675222"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/corca-ai/awiki/releases/download/awiki-v0.7.1/awiki-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "cf00b83cd2362dbcf37483a7bc4fd87847423130ebe0d296079455d4671163fd"
+      url "https://github.com/corca-ai/awiki/releases/download/v0.8.0/awiki-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "be4ca7a9ae4a2d5db721c8be01f388d0f7a667c593ff26c6a7dae025deb542e5"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
+    "aarch64-pc-windows-gnu":    {},
     "aarch64-unknown-linux-gnu": {},
     "x86_64-apple-darwin":       {},
+    "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
